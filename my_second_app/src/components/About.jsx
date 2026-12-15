@@ -19,7 +19,7 @@ const About = () => {
               </section>
             </div>
             <div className="md:col-4">
-              {" "}
+            
               <section className="card">
                 <img src={Lily} className="card-img-top" alt="..." />
                 <div className="card-body">

@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Awez",
+      "email": "awez@gmail.com"
+    },
+    {
+      "id": "2",
+      "name": "Sara",
+      "email": "sarraa@gmail.com"
+    },
+    {
+      "id": "3",
+      "name": "Amina",
+      "email": "amina@gmail.com"
+    },
+    {
+      "id": "4",
+      "name": "Sonal",
+      "email": "sonal@gmail.com"
+    }
+  ]
+}
