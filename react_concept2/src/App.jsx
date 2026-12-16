@@ -1,15 +1,15 @@
-import AxiosExample from "./components/AxiosExample"
-import AxiosPost from "./components/AxiosPost"
+import AxiosCRUD from "./components/AxiosCRUD";
+import AxiosExample from "./components/AxiosExample";
+import AxiosPost from "./components/AxiosPost";
 
 function App() {
-
   return (
     <>
-  <h1>Welcome to Js</h1>
       {/* <AxiosExample/> */}
-      <AxiosPost/>
+      {/* <AxiosPost/> */}
+      <AxiosCRUD />
     </>
-  )
+  );
 }
 
-export default App
+export default App;

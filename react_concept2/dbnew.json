@@ -2,13 +2,13 @@
   "users": [
     {
       "id": "1",
-      "name": "Awez",
-      "email": "awez@gmail.com"
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@gmail.com"
     },
     {
       "id": "2",
-      "name": "Sara",
-      "email": "sarraa@gmail.com"
+      "name": "Priya Patel",
+      "email": "priya.patel@gmail.com"
     },
     {
       "id": "3",
@@ -17,8 +17,38 @@
     },
     {
       "id": "4",
-      "name": "Sonal",
-      "email": "sonal@gmail.com"
+      "name": "Rohan Deshmukh",
+      "email": "rohan.deshmukh@gmail.com"
+    },
+    {
+      "id": "5",
+      "name": "Sneha Kulkarni",
+      "email": "sneha.kulkarni@gmail.com"
+    },
+    {
+      "id": "6",
+      "name": "Vikram Joshi",
+      "email": "vikram.joshi@gmail.com"
+    },
+    {
+      "id": "7",
+      "name": "Ananya Verma",
+      "email": "ananya.verma@gmail.com"
+    },
+    {
+      "id": "8",
+      "name": "Siddharth Nair",
+      "email": "siddharth.nair@gmail.com"
+    },
+    {
+      "id": "9",
+      "name": "Meera Iyer",
+      "email": "meera.iyer@gmail.com"
+    },
+    {
+      "id": "10",
+      "name": "Kabir Khan",
+      "email": "kabir.khan@gmail.com"
     }
   ]
 }
